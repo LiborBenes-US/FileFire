@@ -66,6 +66,6 @@ When your desktop folder becomes cluttered, simply tap the red **🗑 Clear All 
 ## 📄 License
 This codebase is completely open-source and free to adapt under the MIT License.
 
-Application Developer: Dr. Libor Benes, M.A.
-Code Generation: Google AI Mode
+Application Developer: Dr. Libor Benes, M.A.  
+Code Generation: Google AI Mode  
 Date: August 24, 2026
