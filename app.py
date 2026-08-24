@@ -16,11 +16,12 @@ HTML_TEMPLATE = '''
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Local Share</title>
+    <title>FileFire</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <style>
-        body { font-family: sans-serif; margin: 20px; max-width: 600px; background: #f5f5f5; color: #333; }
+        body { font-family: sans-serif; margin: 20px; max-width: 600px; background: #b2ffff; color: #333; }
         .card { background: white; padding: 15px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        h1 { color: red; }
         h3 { margin-top: 0; color: #0066cc; }
         textarea { width: 100%; box-sizing: border-box; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; }
         input[type="file"] { margin-bottom: 15px; width: 100%; }
@@ -35,7 +36,8 @@ HTML_TEMPLATE = '''
 </head>
 <body>
 
-    <h2>Local File & Text Share</h2>
+    <h1><center><b>FileFire</b></center></h>
+    <h4><center>Local File & Text Share</center></h4>
 
     <button onclick="location.reload();" style="background: #28a745; color: white; border: none; padding: 12px; border-radius: 4px; cursor: pointer; width: 100%; margin-bottom: 15px; font-weight: bold; font-size: 16px;">🔄 Tap to Refresh / Check New Files</button>
 
